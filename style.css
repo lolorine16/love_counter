@@ -1,0 +1,39 @@
+
+/* 🎨 Palette pastel */
+:root {
+  --text: #E83B70;
+  --score: #FFD55C;
+  --pink: #ff9dbb;
+  --peach: #ffd1d1;
+  --cream: #fff6dc;
+  --white: #ffffff;
+  --parag: #FF80A7;
+  --purple-dark: #6e6f93;
+  --purple: #c3b8ff;
+  --lilac: #f8d4ff;
+  --bgpink: rgba(232, 59, 112, 0.07);
+  }
+
+
+/* FONT */
+
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url('/fonts/PressStart2P-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  }
+  
+  
+  /* 🧍‍♀️ Body */
+  body {
+  background: linear-gradient(135deg, var(--cream), var(--lilac));
+  font-family: 'Press Start 2P','Apple Color Emoji', monospace;
+  color: var(--purple-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  }
